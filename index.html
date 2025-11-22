@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Peanut Butter Brittle Life Optimizer</title>
+<style>
+  body {
+    background: #0d0d0f;
+    color: #e6e6eb;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+  }
+  h1 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+  }
+  .card {
+    background: #1a1a1d;
+    padding: 16px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+  }
+  button {
+    width: 100%;
+    padding: 14px;
+    font-size: 1.1rem;
+    background: #4b59ff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    margin-top: 12px;
+  }
+</style>
+</head>
+
+<body>
+<h1>Peanut Butter Brittle Life Optimizer</h1>
+
+<div id="output"></div>
+
+<button onclick="generate()">Generate Today</button>
+
+<script>
+  const ev = [
+    "Test drive a Hyundai Kona N Line and compare the regen feel to the Tesla one more time",
+    "Check second hand Model Y listings and mark down anything under 34k",
+    "Plan a winter road trip Valencia to Andorra with charging stops",
+    "Look up Spanish autonomo incentives for 2026 EV updates"
+  ];
+
+  const hospitality = [
+    "Refine the MarketMan vs Competitor matrix for upcoming CSM sync",
+    "Write one improvement idea for inventory flow in hospitality",
+    "Clean your own fridge like a restaurant walk in prep",
+    "Automate one personal process like a smart Mise en Place"
+  ];
+
+  const quests = [
+    "Your Dwarf Cleric must travel the Barrio del Carmen to locate an enchanted coffee that restores stamina",
+    "Your Half Elf Cleric must visit the Mercado Central to barter for herbs that remove back pain",
+    "Your Ranger form must inspect your home for Doorbell of Silence and fix the curse",
+    "A mysterious feline NPC seeks shelter. Offer safe haven or roll for empathy"
+  ];
+
+  const finance = [
+    "Review one category in your monthly budget and trim 5 percent",
+    "Track how much you spent on delivery food this week",
+    "Review the loan you want repaid and define one clear step",
+    "Choose one passive income idea to test for 20 minutes only"
+  ];
+
+  const valencia = [
+    "Check AVE or Cercanias times for a quick trip to Barcelona",
+    "Look for peanut butter brittle anywhere within Valencia",
+    "Note a new place within Ruzafa that you have not tried yet",
+    "Plan a sea walk near Malvarrosa with some good music"
+  ];
+
+  function generate() {
+    function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+    const html = `
+      <div class="card"><strong>EV Insight:</strong><br>${pick(ev)}</div>
+      <div class="card"><strong>Hospitality Priority:</strong><br>${pick(hospitality)}</div>
+      <div class="card"><strong>D&D Quest:</strong><br>${pick(quests)}</div>
+      <div class="card"><strong>Finance Reminder:</strong><br>${pick(finance)}</div>
+      <div class="card"><strong>Valencia Note:</strong><br>${pick(valencia)}</div>
+      <div class="card"><strong>Core Truth:</strong><br>Peanut butter brittle is the single correct default flavour in existence.</div>
+    `;
+    document.getElementById("output").innerHTML = html;
+  }
+</script>
+
+</body>
+</html>
